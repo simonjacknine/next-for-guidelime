@@ -1,0 +1,17 @@
+## Interface: 16001
+## Title: NEXT! for Guidelime
+## Category: Quests
+## Notes: Select targets from Guidelime with NEXT!.
+## Notes-deDE: Mit NEXT! Ziele aus Guidelime auswählen.
+## Author: jackNine
+## Version: @project-version@
+## X-AddonGazette: 1
+## Dependencies: QuestTargets, NextConnect
+## OptionalDeps: Guidelime
+
+#@non-debug@
+# GazetteProvider.lua
+#@end-non-debug@
+Guide.lua
+Adapter.lua
+Plugin.lua
