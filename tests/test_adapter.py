@@ -60,7 +60,7 @@ def test_probe_is_lazy_and_handles_late_loading_and_the_legacy_loader(lua):
 
 
 @pytest.mark.parametrize("change", [
-    "interface = 11509", "interface = 15999", "interface = 17000", "interface = 120105",
+    "interface = 11508", "interface = 15999", "interface = 17000", "interface = 120105",
     "interface = '16001'", "secret = interface", "GetBuildInfo = nil", "GetBuildInfo = error",
     "loaded = false", "loaded = 1", "secret = true", "C_AddOns = nil",
     "C_AddOns.IsAddOnLoaded = error", "secret = C_AddOns.IsAddOnLoaded",

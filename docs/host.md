@@ -1,6 +1,10 @@
 # Guidelime guide targets
 
-Select a guide and enable the left or right target buttons in Guidelime. The Next! alpha registers `guide:guidelime` for **WoW Forever 16001**. Connect controls activation. The adapter checks the Forever interface range and that Guidelime has finished loading.
+Select a guide and enable the left or right target buttons in Guidelime. The Next! alpha registers `guide:guidelime`. Connect controls activation. The adapter checks the supported interfaces and that Guidelime has finished loading.
+
+**Client preview** · WoW Forever, Classic Era, TBC Anniversary, Mists Classic. The [manifest](../tools/product.json) pins the tested interface numbers. Verify the host in game before release.
+
+The [6.027 archive](https://www.curseforge.com/wow/addons/guidelime/files/10119811) loads ActionButtons.lua in its Vanilla, TBC, Mists and Camelot TOCs. Enable the guide’s target buttons.
 
 ## Host versions checked
 

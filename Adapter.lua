@@ -1,9 +1,11 @@
 local _, NS = ...
 
+local supported = {[16001]=true, [11509]=true, [20506]=true, [50504]=true}
+
 local function probe()
     if not NS.Readable(GetBuildInfo) or type(GetBuildInfo) ~= "function" then return false end
     local interface = select(4, GetBuildInfo())
-    if not NS.Integer(interface, 16000, 16999) then return false end
+    if not NS.Readable(interface) or not supported[interface] then return false end
     if not NS.Readable(C_AddOns) then return false end
     local check = C_AddOns and C_AddOns.IsAddOnLoaded
     if not NS.Readable(check) then return false end

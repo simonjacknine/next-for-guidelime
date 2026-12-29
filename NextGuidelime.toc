@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 16001, 11509, 20506, 50504
 ## Title: NEXT! for Guidelime
 ## Category: Quests
 ## Notes: Select targets from Guidelime with NEXT!.
